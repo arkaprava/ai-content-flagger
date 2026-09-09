@@ -1,0 +1,20 @@
+{
+  "name": "ai-content-flagger",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Cross-browser extension that estimates whether article text on a page is AI-generated, using a local on-device model. Estimates only — not proof.",
+  "scripts": {
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^3.3.3",
+    "@mozilla/readability": "^0.5.0",
+    "webextension-polyfill": "^0.12.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  }
+}

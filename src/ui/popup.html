@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <span class="dot" id="dot"></span>
+      <h1>AI Content Flagger</h1>
+    </header>
+
+    <main>
+      <p class="verdict" id="verdict">No estimate yet</p>
+      <div class="meter"><i id="bar"></i></div>
+      <p class="sub" id="sub">Open an article and it is analyzed automatically.</p>
+
+      <dl class="stats" id="stats" hidden></dl>
+    </main>
+
+    <footer>
+      <button id="rerun">Re-analyze this page</button>
+      <button id="options" class="ghost">Settings</button>
+    </footer>
+
+    <p class="disclaim">
+      Estimates from a local model plus stylometry. Text detectors are unreliable
+      and routinely misflag human writing. Not proof.
+    </p>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

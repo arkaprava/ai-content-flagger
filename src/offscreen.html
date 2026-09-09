@@ -1,0 +1,13 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>AI Content Flagger — offscreen worker</title>
+  </head>
+  <body>
+    <!-- Chrome-only: a normal window context that runs the ONNX model, since
+         Chrome's MV3 background service worker cannot (dynamic import() is
+         disallowed in ServiceWorkerGlobalScope). Never shown to the user. -->
+    <script type="module" src="offscreen.js"></script>
+  </body>
+</html>

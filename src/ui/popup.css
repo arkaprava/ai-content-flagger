@@ -1,0 +1,31 @@
+* { box-sizing: border-box; margin: 0; }
+body {
+  width: 300px;
+  font: 13px/1.45 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: #14141a;
+  color: #e7e7ea;
+  padding: 12px;
+}
+header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+h1 { font-size: 13px; font-weight: 600; letter-spacing: 0.02em; }
+.dot { width: 10px; height: 10px; border-radius: 50%; background: #555; flex: none; }
+.dot.human { background: #3ecf8e; }
+.dot.mixed { background: #e6b450; }
+.dot.maybe { background: #f0883e; }
+.dot.ai { background: #ff5c5c; }
+.dot.busy { background: #5b8cff; }
+.verdict { font-size: 15px; font-weight: 650; }
+.meter { height: 6px; border-radius: 4px; background: #23232c; overflow: hidden; margin: 8px 0; }
+.meter > i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #3ecf8e, #e6b450, #ff5c5c); }
+.sub { font-size: 11px; color: #9a9aa5; }
+.stats { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; margin: 10px 0 0; font-size: 11px; }
+.stats dt { color: #9a9aa5; }
+.stats dd { color: #cfcfd6; font-weight: 600; text-align: right; }
+footer { display: flex; gap: 6px; margin: 12px 0 0; }
+button {
+  flex: 1; font-size: 11px; padding: 7px 8px; border-radius: 7px; cursor: pointer;
+  background: #22222b; color: #e7e7ea; border: 1px solid #33333e;
+}
+button:hover { background: #2c2c37; }
+button.ghost { flex: 0 0 auto; background: transparent; }
+.disclaim { margin-top: 10px; font-size: 10px; color: #7d7d88; }

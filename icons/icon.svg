@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <rect width="96" height="96" rx="20" fill="#101014"/>
+  <text x="48" y="52" font-family="system-ui, sans-serif" font-size="44" font-weight="700"
+        fill="#5b8cff" text-anchor="middle" dominant-baseline="central">AI</text>
+  <circle cx="74" cy="24" r="10" fill="#ff5c5c"/>
+</svg>

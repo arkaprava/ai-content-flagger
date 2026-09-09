@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <h1>AI Content Flagger — Settings</h1>
+
+    <label class="check">
+      <input type="checkbox" id="autoAnalyze" />
+      <span>Automatically analyze article pages</span>
+    </label>
+
+    <label class="check">
+      <input type="checkbox" id="highlightParagraphs" />
+      <span>Highlight individual flagged paragraphs on the page</span>
+    </label>
+
+    <label class="field">
+      <span>Flag threshold — paragraphs at or above this P(AI) get highlighted</span>
+      <input type="range" id="threshold" min="0.5" max="0.99" step="0.01" />
+      <output id="thresholdOut"></output>
+    </label>
+
+    <label class="field">
+      <span>Minimum words before a page is analyzed</span>
+      <input type="number" id="minWords" min="100" max="5000" step="50" />
+    </label>
+
+    <label class="field">
+      <span>Model override (advanced — a Hugging Face causal-LM id with ONNX weights, blank = default distilgpt2)</span>
+      <input type="text" id="modelId" placeholder="Xenova/distilgpt2" />
+    </label>
+
+    <label class="field">
+      <span>Disabled sites (one hostname per line)</span>
+      <textarea id="disabledSites" rows="4" placeholder="example.com"></textarea>
+    </label>
+
+    <div class="actions">
+      <button id="save">Save</button>
+      <span id="status"></span>
+    </div>
+
+    <p class="disclaim">
+      This extension produces <b>statistical estimates</b> from a local model and
+      simple stylometry. AI-text detection is not reliable: it misflags human
+      writing, especially by non-native English speakers, and is easily evaded.
+      Do not use these scores to make consequential judgements about a person.
+    </p>
+
+    <script src="options.js"></script>
+  </body>
+</html>
